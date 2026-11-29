@@ -1551,7 +1551,7 @@ export function ClassDetail() {
 
           {/* Mastering & Dedication side by side */}
           {(info.mastering.length > 0 || info.dedication.length > 0) && (
-            <p className="mb-4 rounded-lg border border-gilt/40 bg-gilt/10 px-4 py-3 text-sm text-parchment-800 dark:text-ivory/90">
+            <p className="mx-auto mb-4 w-fit max-w-full rounded-lg border border-gilt/40 bg-gilt/10 px-5 py-3 text-center text-sm leading-relaxed text-parchment-800 dark:text-ivory/90">
               Before you can Master or Dedicate, you must first finish Main Story quests up to{' '}
               <Link
                 to="/quests/circle_1/find_the_mysterious_artifact#part-4-search-for-the-summoner"
