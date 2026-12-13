@@ -1345,7 +1345,7 @@
     "levelRequirement": "77",
     "statRequirements": "58/24/11/33/25",
     "goldRequired": "75,000",
-    "itemRequirements": "Phoenix Claws (2)",
+    "itemRequirements": "Phoenix Claw (2)",
     "prerequisites": "-",
     "learningLocation": "Sapphire Stream",
     "description": "Temporarily paralyzes the enemy in front of you. [Red Dugon]"
