@@ -1,10 +1,11 @@
-name: "Wolf Fang Fist"
+name: Wolf Fang Fist
+class: monk
+element: ''
+levelRequirement: '77'
+statRequirements: 58/24/11/33/25
+goldRequired: '75,000'
+itemRequirements: Phoenix Claw (2)
+prerequisites: '-'
+learningLocation: Sapphire Stream
+description: Temporarily paralyzes the enemy in front of you. [Red Dugon]
 image: /images/abilities/Wolf%20Fang%20Fist.png
-class: "monk"
-levelRequirement: "77"
-statRequirements: "58/24/11/33/25"
-goldRequired: "75,000"
-itemRequirements: "Phoenix Claws (2)"
-prerequisites: "-"
-learningLocation: "Sapphire Stream"
-description: "Temporarily paralyzes the enemy in front of you. [Red Dugon]"
